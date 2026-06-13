@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yehoshua Chmiel | Listenplatz 3</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --primary:#094D8C;
+    --light:#f7f8fa;
+    --dark:#1f2937;
+    --text:#4b5563;
+    --white:#ffffff;
+    --max-width:1200px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    color:var(--text);
+    line-height:1.7;
+    overflow-x:hidden;
+}
+
+.container{
+    width:90%;
+    max-width:var(--max-width);
+    margin:auto;
+}
+
+section{
+    padding:90px 0;
+}
+
+h1,h2,h3{
+    color:var(--primary);
+}
+
+h2{
+    font-size:2.5rem;
+    margin-bottom:20px;
+}
+
+p{
+    margin-bottom:15px;
+}
+
+/* Button */
+.btn{
+    display:inline-block;
+    padding:15px 28px;
+    background:var(--primary);
+    color:#fff;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:700;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+/* NAVBAR */
+.navbar{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    z-index:999;
+    padding:20px 0;
+    background:#fff;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.nav-inner{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-weight:800;
+    color:var(--primary);
+    font-size:1.1rem;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:var(--dark);
+    font-weight:600;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(
+    90deg,
+    rgba(255,255,255,.95) 0%,
+    rgba(255,255,255,.85) 40%,
+    rgba(255,255,255,.15) 70%),
+    url("images/header.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+/* LISTENPLATZ */
+.badge{
+    display:inline-block;
+    font-weight:800;
+    font-size:1.8rem;
+    color:var(--primary);
+    margin-bottom:20px;
+}
+
+/* ABOUT */
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.about-card{
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+}
+
+/* GOALS */
+.goals{
+    background:var(--light);
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    margin-top:40px;
+}
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:18px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* VALUES */
+.values{
+    background:var(--primary);
+    color:white;
+}
+
+.values h2{
+    color:white;
+}
+
+.quote{
+    border-left:4px solid #fff;
+    padding-left:20px;
+    margin-bottom:25px;
+    font-size:1.15rem;
+}
+
+/* CTA */
+.cta{
+    text-align:center;
+}
+
+.cta p{
+    max-width:800px;
+    margin:0 auto 20px;
+    font-size:1.15rem;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+/* FADE */
+.fade{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all .8s ease;
+}
+
+.fade.show{
+    opacity:1;
+    transform:none;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+
+.hero{
+    background-position:70% center;
+}
+
+.hero h1{
+    font-size:2.7rem;
+}
+
+.about-grid{
+    grid-template-columns:1fr;
+}
+
+.nav-links{
+    display:none;
+}
+
+h2{
+    font-size:2rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav class="navbar" id="navbar">
+<div class="container nav-inner">
+
+<div class="logo">
+Yehoshua Chmiel
+</div>
+
+<div class="nav-links">
+<a href="#uebermich">Über mich</a>
+<a href="#ziele">Ziele</a>
+<a href="#werte">Leitsätze</a>
+<a href="#wahl">Wählen</a>
+</div>
+
+</div>
+</nav>
+
+<header class="hero">
+
+<div class="container">
+
+<div class="hero-content">
+
+<div class="badge">
+Listenplatz 3
+</div>
+
+<h1>
+Yehoshua Chmiel
+</h1>
+
+<p>
+Gemeinsam für Gemeinschaft und Zukunft.
+Mit Erfahrung, Verantwortung und klaren Werten für unsere Gemeinde.
+</p>
+
+<a href="#ziele" class="btn">
+Meine Ziele
+</a>
+
+</div>
+
+</div>
+
+</header>
+
+<section id="uebermich">
+
+<div class="container">
+
+<div class="about-grid">
+
+<div class="fade">
+<h2>Über mich</h2>
+
+<p>
+Liebe Gemeindemitglieder,
+ich bin unserer Gemeinde seit meiner Jugend eng verbunden.
+</p>
+
+<p>
+Als Vizepräsident durfte ich wesentliche Beiträge zum Bau des Gemeindezentrums am Jakobsplatz, zur Realisierung und Finanzierung der Zaidman-Seniorenresidenz, zum Aufbau verlässlicher Sicherheitsstrukturen sowie zu den jüngsten Staatsverträgen leisten.
+</p>
+
+<p>
+Diese Verträge ermöglichten eine Verdoppelung der staatlichen Zuschüsse und stärken die Zukunft unserer Gemeinde nachhaltig.
+</p>
+
+</div>
+
+<div class="about-card fade">
+
+<h3>Warum ich erneut kandidiere</h3>
+
+<p>
+Es braucht Erfahrung, Klarheit, Mut und Geschlossenheit.
+</p>
+
+<p>
+Gleichzeitig müssen wir unsere Traditionen bewahren und sie kraftvoll in die Zukunft tragen.
+</p>
+
+<p>
+Gerade in Zeiten wachsender Herausforderungen zeigt sich, wie wichtig eine starke, geeinte und handlungsfähige Gemeinde ist.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="ziele" class="goals">
+
+<div class="container">
+
+<h2 class="fade">Meine Ziele für die Zukunft</h2>
+
+<div class="cards">
+
+<div class="card fade">
+<h3>Religion & Tradition</h3>
+<ul>
+<li>Synagogen unterstützen</li>
+<li>Schabbatonim ausbauen</li>
+<li>Lern- und Bildungsangebote stärken</li>
+</ul>
+</div>
+
+<div class="card fade">
+<h3>Sicherheit & Schutz</h3>
+<ul>
+<li>Antisemitismus konsequent bekämpfen</li>
+<li>Jüdisches Leben sichtbar halten</li>
+<li>Bestmöglicher Schutz der Gemeinde</li>
+</ul>
+</div>
+
+<div class="card fade">
+<h3>Soziale Verantwortung</h3>
+<ul>
+<li>Senioren unterstützen</li>
+<li>Shoah-Überlebende begleiten</li>
+<li>Bedürftige Mitglieder fördern</li>
+<li>Unterstützung für Maccabi, Ruth, WIZO und Magbit</li>
+</ul>
+</div>
+
+<div class="card fade">
+<h3>Jugend & Zukunft</h3>
+<ul>
+<li>Israelreisen fördern</li>
+<li>Austauschprogramme ausbauen</li>
+<li>Junge Menschen stärken</li>
+</ul>
+</div>
+
+<div class="card fade">
+<h3>Gemeinschaft & Kultur</h3>
+<ul>
+<li>Gemeindetag weiterentwickeln</li>
+<li>Dialog mit der Stadtgesellschaft stärken</li>
+<li>Gemeinschaft fördern</li>
+</ul>
+</div>
+
+<div class="card fade">
+<h3>Transparenz & Verantwortung</h3>
+<ul>
+<li>Offene Kommunikation</li>
+<li>Nachhaltige Finanzplanung</li>
+<li>Zukunftsorientierte Entwicklung</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="werte" class="values">
+
+<div class="container">
+
+<h2 class="fade">Meine Leitsätze</h2>
+
+<div class="quote fade">
+Gemeinsam sind wir stark – und gemeinsam werden wir auch in diesen Zeiten bestehen.
+</div>
+
+<div class="quote fade">
+Jüdisches Leben in München soll sichtbar, stolz und selbstbewusst seinen Platz in der Öffentlichkeit einnehmen.
+</div>
+
+<div class="quote fade">
+Unsere Jugend ist unsere Zukunft und verdient Vertrauen und Förderung.
+</div>
+
+<div class="quote fade">
+Antisemitismus bekämpfen wir entschlossen, klar und ohne jedes Zögern.
+</div>
+
+<div class="quote fade">
+Unsere Solidarität mit dem Staat Israel ist unverbrüchlich – heute, morgen und in Zukunft.
+</div>
+
+</div>
+
+</section>
+
+<section id="wahl" class="cta">
+
+<div class="container fade">
+
+<h2>Ihre Stimme zählt</h2>
+
+<p>
+Gehen Sie wählen, weil jede Stimme ein Bekenntnis zu unserer Gemeinde und ihrer Zukunft ist.
+</p>
+
+<p>
+Jüdisches Leben braucht eine starke Gemeinde.
+Dafür bitte ich Sie um Ihr Vertrauen und Ihre Stimme.
+</p>
+
+<p>
+<strong>Shalom und Am Israel Chai!</strong>
+</p>
+
+<a href="#top" class="btn">
+Vielen Dank für Ihre Unterstützung
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+Yehoshua Chmiel · Listenplatz 3
+</p>
+
+</footer>
+
+<script>
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('show');
+}
+});
+},{threshold:0.15});
+
+document.querySelectorAll('.fade').forEach(el=>{
+observer.observe(el);
+});
+</script>
+
+</body>
+</html>
